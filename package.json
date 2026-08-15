@@ -1,0 +1,16 @@
+{
+  "name": "wa-md-selfbot",
+  "version": "1.0.0",
+  "description": "Single-file WhatsApp Multi-Device self-bot, paired from Telegram. Runs on Railway.",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "6.7.24",
+    "pino": "^9.5.0"
+  }
+}
